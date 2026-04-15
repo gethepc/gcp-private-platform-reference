@@ -15,7 +15,7 @@ This reference architecture documents a **GCP-based private platform** designed 
 - Centralised governance, identity, and security posture
 - IaC-driven, auditable infrastructure provisioning
 
-Designed as part of the hybrid cloud programme at **Landis+Gyr**.
+Designed as part of a hybrid cloud programme at a **global utility and IoT enterprise**.
 
 ---
 
@@ -117,7 +117,7 @@ gcp-private-platform-reference/
 
 ## Author
 
-**Prashant Chauhan** — Designed · Architected · Deployed @ Landis+Gyr  
+**Prashant Chauhan** — Designed · Architected · Deployed  
 Google Cloud Professional Architect | Machine Learning Engineer | Security Professional  
 GitHub: [@gethepc](https://github.com/gethepc)  
 LinkedIn: [prashant-chauhan-2b5a0b11](https://www.linkedin.com/in/prashant-chauhan-2b5a0b11/)
