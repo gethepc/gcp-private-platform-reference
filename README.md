@@ -117,7 +117,7 @@ gcp-private-platform-reference/
 
 ## Author
 
-**Prashant Chauhan** — Senior Cloud Architect  
+**Prashant Chauhan** — Designed · Architected · Deployed @ Landis+Gyr  
 Google Cloud Professional Architect | Machine Learning Engineer | Security Professional  
 GitHub: [@gethepc](https://github.com/gethepc)  
 LinkedIn: [prashant-chauhan-2b5a0b11](https://www.linkedin.com/in/prashant-chauhan-2b5a0b11/)
